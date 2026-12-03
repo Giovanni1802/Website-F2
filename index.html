@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="nl" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Giovanni</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/global.js" defer></script>
+</head>
+
+<body class="bg-body-tertiary text-body">
+
+    <header>
+        <nav class="navbar sm:navbar-expand border-bottom py-3">
+            <div class="container position-relative">
+
+                <button class="btn-icon navbar-toggler border-0"
+                        type="button"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#navbarMenu"
+                        aria-controls="navbarMenu"
+                        aria-label="Open menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <a class="navbar-brand position-absolute top-50 start-50 translate-middle fw-semibold"
+                   href="index.html">
+                    Portfolio
+                </a>
+
+                <button class="btn btn-outline-secondary rounded-circle ms-auto"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Wissel thema">
+                    <span id="themeIcon">☼</span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                        id="navbarMenu"
+                        aria-labelledby="navbarMenuLabel">
+
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarMenuLabel">
+                            Menu
+                        </h5>
+
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="drawer"
+                                aria-label="Sluiten">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav nav-pills gap-2">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="/index.html">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/pages/projecten.html">
+                                    Projecten
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/pages/cv.html">
+                                    CV
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/vaardigheden.html">
+                                    Vaardigheden
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/about.html">
+                                    Over mij
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/contact.html">
+                                    Contact
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </dialog>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="container mt-4 mb-5">
+
+        <!-- Introductie -->
+        <section class="pt-3 pb-2">
+
+            <p class="small text-uppercase text-secondary mb-2">
+                Giovanni / Portfolio
+            </p>
+
+            <h1 class="display-4 fw-bold mb-3">
+                Hoi, ik ben Giovanni.
+            </h1>
+
+            <h2 class="h5 fw-semibold mb-2">
+                Software developer in opleiding / op zoek naar stage
+            </h2>
+
+            <p class="text-body-secondary mb-0">
+                Ik zet nieuwsgierigheid om in digitale oplossingen,
+                één project tegelijk.
+            </p>
+
+        </section>
+
+
+
+<!-- Persoon achter de pixels -->
+<section class="pt-2 pb-0 mb-2">
+
+    <div class="row g-2 align-items-start">
+
+        <div class="col-8 col-md-10">
+
+            <h2 class="h3 fw-bold lh-sm mb-2">
+                De persoon<br>
+                achter de pixels.
+            </h2>
+
+            <p class="text-body-secondary mb-0">
+                Eigen portretfoto nog toevoegen.
+            </p>
+
+        </div>
+
+        <div class="col-4 col-md-2 d-flex justify-content-end">
+
+            <div class="ratio ratio-1x1 w-75">
+                <img src="./images/test.webp"
+                     alt="Portret van Giovanni"
+                     class="rounded-4 shadow-sm w-75 h-75 object-fit-cover">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- Knoppen -->
+        <section class="bg-primary-subtle rounded-4 p-4 p-md-5 my-4">
+
+            <a href="pages/projecten.html"
+               class="btn btn-dark rounded-pill px-4 py-3">
+                Bekijk mijn projecten ↗
+            </a>
+
+            <a href="pages/contact.html"
+               class="btn btn-outline-secondary rounded-pill px-4 py-3">
+                Neem contact op ↗
+            </a>
+
+        </section>
+
+
+        <!-- Projecten -->
+        <section class="my-5">
+
+            <h2 class="h3 fw-bold mb-4">
+                Een kijkje in mijn werk
+            </h2>
+
+            <a href="pages/projecten.html">
+                <img src="images/websiteProject.png"
+                     class="img-fluid rounded-4 w-100 mb-3"
+                     alt="Screenshot van mijn website">
+            </a>
+
+            <h3 class="h5 fw-bold mt-3">
+                Van schets naar scherm
+            </h3>
+
+            <p class="text-body-secondary">
+                Een eerste stap in webdevelopment.
+                Ontdek de uitwerking en de keuzes achter mijn website.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="bg-dark text-light py-4 mt-5">
+
+        <div class="container">
+
+            <a href="pages/contact.html"
+               class="link-light text-decoration-none fw-semibold">
+                Contact ↗
+            </a>
+
+            <div class="d-flex gap-3 my-3">
+
+                <a href="https://www.linkedin.com/in/giovanni-guijt-a5a439451"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-light small">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/Giovanni1802"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-light small">
+                    GitHub ↗
+                </a>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <p class="text-secondary small mb-0">
+                © 2026 Giovanni
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

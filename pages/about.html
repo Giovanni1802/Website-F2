@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Over mij | Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles/about.css">
+
+    <script src="../scripts/index.js" defer></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar sm:navbar-expand border-bottom py-3">
+            <div class="container position-relative">
+
+                <button class="btn-icon navbar-toggler border-0"
+                        type="button"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#navbarMenu"
+                        aria-controls="navbarMenu"
+                        aria-label="Open menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <a class="navbar-brand position-absolute top-50 start-50 translate-middle fw-semibold"
+                   href="../index.html">
+                    Portfolio
+                </a>
+
+                <button class="btn btn-outline-secondary rounded-circle ms-auto"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Wissel thema">
+
+                    <span id="themeIcon">☼</span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                        id="navbarMenu"
+                        aria-labelledby="navbarMenuLabel">
+
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarMenuLabel">
+                            Menu
+                        </h5>
+
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="drawer"
+                                aria-label="Sluiten">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav nav-pills gap-2">
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="../index.html">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="projecten.html">
+                                    Projecten
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="cv.html">
+                                    CV
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="vaardigheden.html">
+                                    Vaardigheden
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active"
+                                   href="about.html"
+                                   aria-current="page">
+                                    Over mij
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </dialog>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- Introductie -->
+
+        <section class="py-3 py-md-5">
+
+            <p class="small text-uppercase text-secondary mb-3">
+                Giovanni / Portfolio
+            </p>
+
+            <h1 class="display-4 fw-bold mb-3">
+                Mijn verhaal
+            </h1>
+
+            <h2 class="h5 fw-semibold mb-3">
+                Mijn motivatie, achtergrond en interesses.
+            </h2>
+
+        </section>
+
+        <!-- Introductiebox -->
+
+        <section class="my-4">
+
+            <div class="bg-lavender rounded-4 p-4">
+
+                <h2 class="h3 fw-bold mb-3">
+                    Nieuwsgierig van nature.<br>
+                    Developer in wording.
+                </h2>
+
+                <p class="fs-6 mb-0">
+                    Ik wil begrijpen hoe dingen werken — en ze daarna zelf bouwen.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Wie ik ben -->
+
+        <section class="my-5">
+
+            <p class="small text-uppercase text-secondary fw-semibold mb-3">
+                01 / Wie ik ben
+            </p>
+
+            <h2 class="display-6 fw-semibold mb-3">
+                Leren door te doen
+            </h2>
+
+            <p class="fs-5 text-body-secondary">
+                Ik leer graag door iets te maken, te testen en opnieuw te proberen.
+                Elk project helpt me een stap verder.
+            </p>
+
+        </section>
+
+        <hr class="my-5 border-secondary opacity-80">
+
+        <!-- Mijn motivatie -->
+
+        <section class="my-5">
+
+            <p class="small text-uppercase text-secondary fw-semibold mb-3">
+                02 / Mijn motivatie
+            </p>
+
+            <h2 class="display-6 fw-semibold mb-3">
+                Van idee tot iets dat werkt
+            </h2>
+
+            <p class="fs-5 text-body-secondary">
+                Wat mij aanspreekt in softwareontwikkeling is de combinatie
+                van logisch nadenken en creativiteit.
+                Ik wil oplossingen bouwen die duidelijk zijn en mensen echt helpen.
+            </p>
+
+        </section>
+
+        <hr class="my-5 border-secondary opacity-80">
+
+        <!-- Buiten de opleiding -->
+
+        <section class="my-5">
+
+            <p class="small text-uppercase text-secondary fw-semibold mb-3">
+                03 / Buiten de opleiding
+            </p>
+
+            <h2 class="display-6 fw-semibold mb-3">
+                Ook naast mijn scherm
+            </h2>
+
+            <p class="fs-5 text-body-secondary">
+                Ook naast mijn scherm ben ik veel bezig met technologie en software.
+                Vooral gamen, kleine programmeerprojecten en brainstormen over
+                hoe dingen werken vind ik interessant.
+                Ik vind het leuk om te ontdekken hoe alles in elkaar zit
+                en wil dat later ook toepassen.
+            </p>
+
+        </section>
+
+        <hr class="my-5 border-secondary opacity-80">
+
+        <!-- CV-knop -->
+
+        <section class="my-5">
+
+            <a href="cv.html"
+               class="btn btn-outline-secondary rounded-pill w-100 px-4 py-3">
+                Bekijk mijn CV ↗
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+
+        <div class="container">
+
+            <a href="contact.html"
+               class="link-light text-decoration-none fw-semibold">
+                Contact ↗
+            </a>
+
+            <div class="d-flex gap-3 my-3">
+
+                <a href="https://www.linkedin.com/in/giovanni-guijt-a5a439451"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-light small">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/Giovanni1802"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-light small">
+                    GitHub ↗
+                </a>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <p class="text-secondary small mb-0">
+                © 2026 Giovanni
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

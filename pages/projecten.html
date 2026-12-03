@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Projecten</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/scripts/global.js" defer></script>
+</head>
+<body>
+        <header>
+        <nav class="navbar sm:navbar-expand border-bottom py-3">
+            <div class="container position-relative">
+
+                <button class="btn-icon navbar-toggler border-0"
+                        type="button"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#navbarMenu"
+                        aria-controls="navbarMenu"
+                        aria-label="Open menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <a class="navbar-brand position-absolute top-50 start-50 translate-middle fw-semibold"
+                   href="index.html">
+                    Portfolio
+                </a>
+
+                <button class="btn btn-outline-secondary rounded-circle ms-auto"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Wissel thema">
+                    <span id="themeIcon">☼</span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                        id="navbarMenu"
+                        aria-labelledby="navbarMenuLabel">
+
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarMenuLabel">
+                            Menu
+                        </h5>
+
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="drawer"
+                                aria-label="Sluiten">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav nav-pills gap-2">
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="./pages/projecten.html">
+                                    Projecten
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="./pages/cv.html">
+                                    CV
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/vaardigheden.html">
+                                    Vaardigheden
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/about.html">
+                                    Over mij
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/contact.html">
+                                    Contact
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </dialog>
+
+            </div>
+        </nav>
+    </header>
+</body>
+</html>
