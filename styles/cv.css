@@ -1,0 +1,23 @@
+
+/* CV pagina */
+
+main section {
+    max-width: 100%;
+}
+
+main section h2 {
+    letter-spacing: -0.5px;
+}
+
+main section p {
+    line-height: 1.6;
+}
+
+main hr {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+main .bg-secondary {
+    line-height: 1.5;
+}

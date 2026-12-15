@@ -1,0 +1,16 @@
+.bg-vaardighedenEen {
+    background-color: #766991;
+}
+
+.bg-vaardighedenTwee{
+    background-color: rgb(122, 136, 51);
+}
+
+.bg-vaardighedenDrie{
+    background-color: rgb(124, 57, 99);
+}
+
+.kleine-br{
+    display: block;
+    height: 6px; 
+}
